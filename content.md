@@ -2,10 +2,10 @@ Heading tags in HTML provide a way to structure the page with large, bold text t
     
 The title at the top of this page is typically enclosed in an `<h1>` tag. The following are produced by the specified tag.
 
-<h2>Heading Level 2</h2>
-<h3>Heading Level 3</h3>
-<h4>Heading Level 4</h4>
-<h5>Heading Level 5</h5>
-<h6>Heading Level 6</h6>
+# Heading Level 2
+## Heading Level 3
+### Heading Level 4
+#### Heading Level 5
+##### Heading Level 6
 
 As well as visually indicating the hierarchy of content, heading tags also describe the structure of the document for other tools, which can be useful for accessibility tools and search engine optimization.
